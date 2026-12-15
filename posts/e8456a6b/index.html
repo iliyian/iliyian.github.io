@@ -1,0 +1,961 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>送出的礼物 | 易安的小世界</title><meta name="author" content="iliyian"><meta name="copyright" content="iliyian"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#f8f6f4"><meta name="description" content="或许有些东西能穿越时间，抵达永远">
+<meta property="og:type" content="article">
+<meta property="og:title" content="送出的礼物">
+<meta property="og:url" content="https://iliyian.com/posts/e8456a6b/">
+<meta property="og:site_name" content="易安的小世界">
+<meta property="og:description" content="或许有些东西能穿越时间，抵达永远">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://r2-imgs.iliyian.com/img/IMG_20261209_162810.jpg">
+<meta property="article:published_time" content="2026-12-10T18:51:08.000Z">
+<meta property="article:modified_time" content="2026-12-15T10:09:08.000Z">
+<meta property="article:author" content="iliyian">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://r2-imgs.iliyian.com/img/IMG_20261209_162810.jpg"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "送出的礼物",
+  "url": "https://iliyian.com/posts/e8456a6b/",
+  "image": "https://r2-imgs.iliyian.com/img/IMG_20261209_162810.jpg",
+  "datePublished": "2026-12-10T18:51:08.000Z",
+  "dateModified": "2026-12-15T10:09:08.000Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "iliyian",
+      "url": "https://iliyian.com"
+    }
+  ]
+}</script><link rel="shortcut icon" href="https://r2-imgs.iliyian.com/img/bookgirl_ico.jpg"><link rel="canonical" href="https://iliyian.com/posts/e8456a6b/"><link rel="preconnect" href="https://r2-imgs.iliyian.com"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/css/fontawesome-subset.css"><link rel="stylesheet" href="https://r2-imgs.iliyian.com/js/@fancyapps/ui/6.1.14/dist/fancybox/fancybox.css" media="print" onload="this.media='all'"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#1a1a2e')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#f8f6f4')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":false,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"簡"},
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":true},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '天',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://r2-imgs.iliyian.com/js/@egjs/infinitegrid/4.13.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: true,
+  islazyloadPlugin: true,
+  isAnchor: true,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '送出的礼物',
+  isHighlightShrink: true,
+  isToc: true,
+  pageType: 'post'
+}</script><script>window.loadMeting = window.loadMeting || function () {};</script><link rel="preload" href="/fonts/LXGWWenKai-Screen.woff2?v=1936bf03" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/custom.css" media="defer" onload="this.media='all'"><link rel="stylesheet" href="/css/iconfont.css" media="defer" onload="this.media='all'"><link rel="stylesheet" href="/css/music.css" media="defer" onload="this.media='all'"><link rel="stylesheet" href="/css/aplayer-custom.css" media="defer" onload="this.media='all'"><!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//mat.iliyian.com/";
+    _paq.push(['setTrackerUrl', u+'t']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'mat.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+<script>
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="Ji Yi init fn mn Ur pn bn cn capture calculateEventProperties Sn register register_once register_for_session unregister unregister_for_session Tn getFeatureFlag getFeatureFlagPayload getFeatureFlagResult getAllFeatureFlags isFeatureEnabled reloadFeatureFlags updateFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey displaySurvey cancelPendingSurvey canRenderSurvey canRenderSurveyAsync Mn identify setPersonProperties unsetPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset shutdown setIdentity clearIdentity get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException addExceptionStep captureLog startExceptionAutocapture stopExceptionAutocapture loadToolbar get_property getSessionProperty Cn xn createPersonProfile setInternalOrTestUser In hn Pn opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing get_explicit_consent_status is_capturing clear_opt_in_out_capturing debug Vr Rt getPageViewId captureTraceFeedback captureTraceMetric an".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  posthog.init('phc_wib2S3JfFRaaaAVNFN4miJq2S8zKquKuZa9nQuV3hL2y', {
+      api_host: 'https://posth.iliyian.com',
+      defaults: '2026-05-30',
+      person_profiles: 'always', // or 'always' to create profiles for anonymous users as well
+      capture_copied_text: true
+  })
+</script>
+<meta name="generator" content="Hexo 8.1.2"><link rel="alternate" href="/atom.xml" title="易安的小世界" type="application/atom+xml">
+<style id="hero-mobile-style">@media (max-width:767px) and (max-aspect-ratio:1/2){#page-header.full_page[data-hero-mobile]{background-image:url("https://r2-imgs.iliyian.com/img/hero-mobile-1170x2532.avif")!important;background-position:center 35%}#web_bg[data-web-bg-mobile]{background-image:url("https://r2-imgs.iliyian.com/img/web-bg-mobile-1170x2532.avif")!important}}</style><link rel="alternate" hreflang="zh-CN" href="https://iliyian.com/posts/e8456a6b/"><link rel="alternate" hreflang="en" href="https://iliyian.com/en/posts/e8456a6b/"><link rel="alternate" hreflang="x-default" href="https://iliyian.com/posts/e8456a6b/"><meta property="og:locale:alternate" content="en_US"></head><body><div class="bg-animation" id="web_bg" style="background-image: url(https://r2-imgs.iliyian.com/img/雨に耳を傾ける.avif);" data-web-bg-mobile></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="https://r2-imgs.iliyian.com/img/loading-cat.gif" data-lazy-src="https://r2-imgs.iliyian.com/img/37.jpg" onerror="this.onerror=null;this.src='https://http.cat/404'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">58</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">39</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">22</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/en/"><i class="fa-fw fas fa-language"></i><span> English</span></a></div><div class="menus_item"><a class="site-page" href="/music/"><i class="fa-fw fas fa-music"></i><span> 音乐馆</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 任意门</span></a></div><div class="menus_item"><a class="site-page" href="/game/"><i class="fa-fw fas fa-chess-queen"></i><span> 游乐园</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url(https://r2-imgs.iliyian.com/cdn-cgi/image/format=webp,quality=80/img/IMG_20261209_162810.jpg);" data-cover-src="https://r2-imgs.iliyian.com/img/IMG_20261209_162810.jpg"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">易安的小世界</span></a><a class="nav-page-title" href="/"><span class="site-name">送出的礼物</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/en/"><i class="fa-fw fas fa-language"></i><span> English</span></a></div><div class="menus_item"><a class="site-page" href="/music/"><i class="fa-fw fas fa-music"></i><span> 音乐馆</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 任意门</span></a></div><div class="menus_item"><a class="site-page" href="/game/"><i class="fa-fw fas fa-chess-queen"></i><span> 游乐园</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">送出的礼物</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="fa-fw post-meta-icon far fa-calendar-alt"></i><span class="post-meta-label">发表于</span><time datetime="2026-12-10T18:51:08.000Z" title="发表于 2026-12-10 18:51:08">2026-12-10</time></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">总字数:</span><span class="word-count">7402</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>27 分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><h2 id="送出的礼物">送出的礼物</h2>
+<p>晕晕的，不知为何，明明已经是第二天了，心情依然十分激动。毕竟对于送出礼物的人来说，没有什么比接受礼物的人的开心更让人开心的了吧？</p>
+<p>正如《未送出的礼物》中所描写的，这份礼物我已经准备了一年了，白色的盒子静静的躺在桌角，吃了一整年的灰，纯白的纸袋子也已泛上几乎看不见的浅黄，袋子底部的陈灰，小心翼翼的试了各种方式都没有去除，用风扇吹还是用纸巾擦都不行。于是换了一整套新的袋子和盒子。</p>
+<p>好吧即使是在昨天早上，按照过去的惯例给她发了生日红包后，也是各种的和无数次的反噬啊，她会不会拒绝，她会不会不喜欢，她会不会因此压力很大，她会不会出于焦虑然后各种疏远我。我确实不确定自己是不是喜欢她呢。</p>
+<p>白天我在微信上说的是一份“实体的小礼物”，主打一个预期差，毕竟在已经有红包的前提下，应该不会觉得这个礼物会很贵重吧……？而且据说人类的情绪收益函数是个下凸的曲线，所以分两次给予的礼物似乎也比一次性全部给出要好……？</p>
+<p>至于贺卡，哎，好久没写字了，感觉行书之类的还是太难了，何况，现代人普遍没有书法审美，就那些被普遍应用作系统字体的手机主题商店里面的个性字体看起来各有美感，但只要临过几次书法帖就会发现全是花拳绣腿，故弄玄虚，凌乱不堪，各种莫名其妙的笔画，真的不如一笔一画去描个印刷体。练习了几次后，也是只在贺卡上面写了她的名，生日快乐，我的名字。没有写她的姓。不开玩笑的说，当年米芾在蜀素上面写字都没我紧张。然后发现，怎么说呢，快字右半边的央字的结构过于向内部居中了，典型的欧阳询的险峻的风格而不是颜真卿的外拓风格，可以很明显的看出落笔者当时的心理，就不太适合生日这种氛围和情绪，但是写都写了，也就……何况这种东西还是十分细微的，一般也看不出来。感觉自己的签名也不好看。她的评价是“能感觉到你是一笔一画写的”，看起来似乎有些工整过头而活力不足么，果然还是太久没写字了。</p>
+<p>本来想在生日快乐后面补一行字的，这样看起来刚好可以居中对称，原来的生日快乐四个字稍微有点偏上了。也就是：</p>
+<p>永绥吉劭。</p>
+<p>想要的是那种古风的，就很有我的个人特色嘛，便想到了以前经常背诵和很喜欢的千字文中的这句。但是怎么说呢，她可能两个字都不认识，我也是昨天才发现第二个字不读ruo，第四个字不读zhao……原来这么久以来都是读错的，而且放到语境里面由于前面一句是指薪修祜，就有种侧重于祭祀与家族后代的感觉，用于生日似乎不是很妥当，虽然单拎出来并且只考虑字面意思的话也还行吧。</p>
+<p>总之有点后悔没有这么写。依然是未选择的道路。</p>
+<p>另外的选项是写几段话。也就是：</p>
+<p>过去、当下、未来</p>
+<p>未必确有其界限</p>
+<p>或许有些东西能穿越时间</p>
+<p>抵达永远</p>
+<p>但是怎么说呢，情绪不太对？生日这种纯粹开心的场合，似乎不应该用否定的句子？如果稍微修缮一下：</p>
+<p>有些东西能穿越时间</p>
+<p>抵达永远</p>
+<p>倒是似乎还行？但是怎么说呢？</p>
+<p>而且如果是写这些的话，其实还有双关的意味：她只要搜一下，就能发现这其实是某首歌的歌词，其中的“有些东西”也就是“爱”。因为当时正好听到那首歌来着。这更类似于一种只有她对我有一定想法的前提下才会存在和生效的表白。就很无敌知道吧。</p>
+<p>但是修缮后依然感觉情绪上似乎不太对，也就没有采用。</p>
+<p>后来证明果然是想多了，情绪什么的，线下见面时分明十分十分融洽，感觉写什么都可以啊？还不如多写一点字呢。至于画画还是相当相当有难度的……</p>
+<p>总之最后还是只写了生日快乐。</p>
+<p>下午她提到本来很快就做完工作了，但是还要发给老师。微信上面她两次都是劝我说，之后我们出去玩的时候给她，虽然如果她第三次依然如此请求我很大概率就会顺从她的意思了，不过果然还是得生日当天。第一次是我提及礼物的存在之后，然后发了几个表情包，和她比起来，我好像都不怎么发表情包，因为就感觉很难选。第二次好像是因为不确定自己晚上会忙到几点。她还提到自己已经点了晚餐的外卖。</p>
+<p>哎，早知道应该早些的时候直接问问看她晚饭打算如何解决的，说不定还能一起吃个饭……？虽然我在那之前也确实没有什么计划就是了，也有计划说是，注意到打铁关地铁站回学校的路上刚好有家开到晚上十点的星巴克，如果她吃过饭了，说不定可以在那边聊，不过后面也自然就没有然后了了。</p>
+<p>而且如果一起吃个饭的话，说不定还可以一起吃个蛋糕，许个愿。感觉她似乎并不是很在意这些仪式的样子呢。她自己的也是如此。</p>
+<p>不过注意到上次我生日在微信上提了法餐的备选项后，她提到我要穿西装，她要穿礼服，等以后有钱了一起去吃什么的。甚至线下还提了一遍，就很有趣。</p>
+<p>她好像确实经常提到我们以后。上次生日也是，提到以后一起来附近看电影。</p>
+<p>这一点和前几年似乎不太相同么？虽然去年好像也提到过一次，但是今年的频率莫名的十分的高。</p>
+<p>只能说微信上面的聊天实在是不如线下面对面聊天啊。微信上面书面语言的损失真的很大，会损失掉语气，神态，动作，表情。而且需要二次加工实在是劳神。而且当面拆开也比回寝室后她自己拆开要好很多吧。</p>
+<p>而且，多见面总是好的吧！</p>
+<p>我们见面的地点是在她寝室楼下附近的小卖部里，因为附近其他地方似乎确实没有桌子了，毕竟我提到还是更喜欢她可以当面拆开。而我总不能去女寝一楼的大厅吧。小卖部里人还挺多的，我们大概是从七点接近八点的时候开始，一直聊到了九点左右小卖部关门，好像不能叫小卖部，具体什么名字忘了……好像是什么中心来着。</p>
+<p>那一个小时里面周围的人还真是人来人往，不过倒是没有任何人在意我们的样子。也可能是我没有注意到，我的全部注意力都在她身上了。</p>
+<p>我记得，她将白色的礼盒从袋子中慢慢取出后，小心翼翼的拆开那白色丝带系成的蝴蝶结，没有想到这蝴蝶结其实是假的，上面其实是一个盖子，只需要取下盖子就可以了。她说以为我还专门打了一个蝴蝶结，笑死了。不过之后的礼物是否要手系一个呢，确实挺好看的。</p>
+<p>装着小金豆的玻璃瓶静静的躺在浅黄色拉菲草的中间，周围有暖色的灯光衬着，她说一开始都没有注意到礼物的主体，这点倒是客观上确实，为了固定，我记得当时把玻璃瓶在拉菲草里面埋的挺深的，而且，金豆实在是太小了，小于周围的灯光，小于一滴水珠，小于一首歌，小于一回永恒的接吻。</p>
+<p>瓶子里面纸条上的“苟富贵勿相忘”，这倒是一年前写的了，墨已经有些洇开了，不过她不知道这一点，感觉盒子里面放这个确实挺好笑的，她当时都笑得背靠在椅子上，完全向后面仰过去了。</p>
+<p>我怎么没有在线下多夸夸她呢？我想说她的手好好看，我注意到她的左手只剩拇指还留着浅绿色的美甲，她的手指比我的要细上很多，真想握住她的手。</p>
+<p>可以看出她确实很喜欢这件礼物，也确实很惊喜我竟然还记得她的喜好这件事。拆开礼物的瞬间大概是我和她都最开心的时刻了。·</p>
+<p>我记得她的原话是，天呐，这是真的黄金吗，那现在的金价是多少啊，这是一克吗？那加上白天的红包，你一共给了我****元了啊。</p>
+<p>她将金豆托在指尖，说金豆在手里沉甸甸的，然后怀疑之前小时候家人在她的生日给她买的金饰品是不是真的有一克。总之似乎很幸运的这似乎是她目前手头唯一的一份黄金呢。</p>
+<p>她当时兴奋的说，自己真的很想发个朋友圈，可是由于有很多实习相关的老师啊什么的，然后又不方便屏蔽，而且注意到她确实好像很久没发朋友圈了？反正我好像一次都没见过……总之看起来确实很开心了，毕竟，黄金作为礼物，本身就确实还是很少见的吧……？而且如果是想要发朋友圈的那种分享欲望的冲动，确实可以作为开心和接受的证明。其实今天白天一直在想，她会不会也和其他人说自己的这件礼物呢？如果是要溢出的喜悦。</p>
+<p>此时此刻，想到她的脸和昨天的事情就莫名的感到很开心呢。虽然她也确实推辞了三四次来着，说是太贵重了，但是毕竟是线下，多坚持几次还是比线上要容易很多的，然后她自然也就收下了，她也知道我是在24年中买的，当时也就五六百的样子。</p>
+<p>她提到自己确实之前有想过买黄金，但是太贵了没下得去手。</p>
+<p>啊真的不知道为什么，或许是最近见面次数多了吧，感觉她越看越好看。就很可爱的那种感觉。特别可爱，尤其是她不自觉中右手拇指和食指分开撑在嘴唇两侧的脸颊上，手肘撑在桌子上，已经不记得她当时在说些什么了，只记得她的神态：</p>
+<p>简直可爱到犯规。</p>
+<p>刚才我也试着做了做这个动作，有一种微笑的意思，就很开心。</p>
+<p>她给我分享了很多关于她生活的事，感觉更多是由于我的退却拒答，所以虽然她也有相对于之前更多的问关于我的一些事情，不过更多的还是聊关于她自己的，然后我不断的在一旁附和，她的生活确实和我的生活挺不一样的。</p>
+<p>感觉她几乎把自己的生活里面的一切都和我说了，话题已经逐渐和之前的几次开始逐渐重复了。主要是关于她的实习工作和一些东西，还有一些专业领域的工作细节，还有出差中的一些事，自己每天都吃些什么，通勤的时间，工作的地点周围的趣事，工作的环境，暖洋洋的中央空调，工作中的摸鱼时光。</p>
+<p>还有她喜欢的羽绒服的牌子。她提到今天家人和我都给她发了红包，就很开心，刚好可以拿下一件心心念念了好久的毛衣。女孩子的衣服怎么这么贵，不过也不一定，她更喜欢大牌子，波司登羽绒服啦，大牌的毛衣啦，都是差不多半颗黄金的价格。有个一百多的她完全不打算买。</p>
+<p>有趣的事情是，我吐槽她的衣服贵的时候她说我还知道贵，明明这个黄金更贵……</p>
+<p>她也有各种通过途径赚钱，灰色的和一些什么的，不过在我看来这，也算灰色么……她还主动跟我透露了自己每天的实习工资还有自己目前的积蓄，看起来确实很信任了……</p>
+<p>她提到有个舍友在年初金价最高的时候买入了一些黄金的衍生品，到现在我估计是回撤了百分之三十左右。她提到有个老师天天说自己的基金又绿了。她也记得之前黄仁勋的那件事，和英伟达股价暴跌，可能还有之后回归的事情，还吐槽自己知道消息的时候总是已经晚了，不过倒是不知道英伟达最近因为一些事件已经抹去黄仁勋回归的所有涨幅了，果然还是我更关注这些东西么。</p>
+<p>感觉她更多的聊到的还是衣服上面的，各种跟我分享和吐槽哪里可以买到便宜的衣服，说是支付宝上面的惊喜市集有概率以比较优惠的价格买到淘宝上面的东西，还提到有一次她喜欢的一个品类，刚好只在她的那个size和她喜欢的颜色有货。顺便发现什么叫我不在惊喜市集的邀请范围内。</p>
+<p>她好像是在得物买了很多衣服。有趣的是，注意到她内搭的毛衣可能已经是我们之前见面以来她至少第四次穿了，看起来她确实相当喜欢了，也确实很可爱很漂亮。</p>
+<p>她提到自己有很多衣服，还提到了之后工作时候租房的什么事情。</p>
+<p>我能够回想起来她的眼睛。我已经深深的记住了她的眼睛，和她说话时，大笑时眼睛的变化。她的眼睛是比较细长的类型，不像丹凤，而像柳叶。她喜欢时而眯一下眼。不记得她有没有扎头发了。</p>
+<p>说起来之前学了好久的杜氏微笑在当时也没有用上，当时的情境之下啊，脑海中完全没有什么分析微表情的想法好吧，脑海的算力和带宽都用来认真的聆听和观察了。虽然记忆中她的笑容好像确实有眼睛周围那什么区的肌肉的变化，但这到底还是一种她开心的作证吧，而这点已经有相当多的其他的作证了。何况我连样例都不能做到百分百区分。</p>
+<p>我记得中途我们有过一次好几秒的比较长的对视，好吧最后还是我害羞了主动避开了视线。</p>
+<p>她给我看了自己想染的白金色长发，也给我看了另一种深红棕色的长发。她还记得高一那位化学老师，从某985来到我们那座小县城教书，说是她的老师是袁隆平的再传弟子什么的，她原来染的是绿发还是什么颜色来着，虽然我自己是记不太清了，淡去后就变成了黄发。</p>
+<p>我注意到她的嘴唇稍微有些发紫，看起来是冬天太冷了，不过她明明穿的比我多来着，毛衣加上羽绒服，感觉我穿这么多恐怕会热死，而且据说女生不是一般来说比男生更抗寒么，说是由于脂肪的分布之类的。我倒是一直以来都更喜欢少穿些衣服。她的嘴唇薄薄的，不知道我为何会下意识的注意她嘴唇附近的区域。</p>
+<p>我可以将自己分成两份，其中一份是迫切希望和她谈恋爱的一份，迫切的想要陪伴，可能也有一些性需求，另一份则是单纯的作为好朋友了。虽然令第一个我感到十分悲伤的是，她目前确实对我没有什么浪漫的想法？真的吗，大概是真的吧……？但是令第二个我感到十分欣喜的是，她对我的礼物感到很开心，并且接受了。</p>
+<p>这两个我是难以分开的，时而第一个我占据优势，时而第二个我，我是他们的总和而不是其中的一个。我就是我，她也就是她，对于某些事情，我们的选择和想法终究会坍缩。</p>
+<p>即使那些社会学啊心理学啊的文献可以针对某些现象给出某些百分比的解答或者对人按照百分比来划分，但是，人不是概率的而是确定的。这或许也可以作为AI永远难以真正进行情感辅助的作证。</p>
+<p>她确实是很聪明的女孩子，我当面就是这样夸她的，她听到后嘿嘿的笑了，说自己在实习的时候经常搞错一些东西，都需要两次才行。但之后也补充到，自己确实感觉自己挺聪明的。这不就是事实嘛。</p>
+<p>说起来似乎有某心理学研究表明送礼者更在乎送出礼物的那个当下对方的情绪和当时的一些事情而收礼者则更在乎礼物的长期用途，怎么似乎前者还真的挺有道理的，不过怎么说呢，好像长期用途也是不错的？</p>
+<p>虽然我觉得她打算多攒一些然后打成金首饰的想法，怎么说呢，可以理解？但是我感觉黄金作为避险资产，最好的表现形式就是黄金本身……?好吧金首饰好像也挺保值的。</p>
+<p>她后来还在玻璃瓶里面塞了一些拉菲草来着，说是为了防止金豆晃动，emmm，虽然我倒是不会这么做，但是她可以做任何事。</p>
+<p>不过感觉她的小红书的信息流估计和我的完全不一样，绝对不会有各种乱七八糟的情感类话题，也不会在意金豆是不是一般只有确定关系的男女朋友才会送的，而只是一件来自朋友的比较宝贵的礼物。虽然不理解为什么我们必须假设西西弗斯是幸福的，在这里我似乎必须假设她还没有喜欢我。</p>
+<p>她说今天真的非常开心。虽然记不得她后面说的是什么了，反正我说的好像是，毕竟今天是你的生日嘛，你就应该开心。她说，是这样的。</p>
+<p>写的最混乱的一次，要写的东西实在是太多了啊。</p>
+<p>读者一定想不到，即使是在白天确定了晚上会有一份礼物之后，那个下午我依然出于某些理由而后悔了，似乎不应该是金豆，当时出于什么原因呢，我感觉无非也就那几种，她不会立刻和我谈恋爱之类的，会因此疏远我之类的。最后的推动力还是，毕竟她之前请我吃了两餐饭呢，仅仅基于这个我也应该还她的人情吧。不过线下倒是完全没有提及这回事。</p>
+<p>只能说完全是我多想了哈哈哈哈哈哈，她根本不是一个会内耗的人，她是一个内心很强大的人，或许我也是喜欢上了她的这一点，我的内心似乎有点……？读者可以轻松的在这几十篇文章中发现我的内心是怎么样的。或许她的这一点正是我喜欢的吧。</p>
+<p>但是只能说暂时已经完全可以接受她现在不喜欢我这一点了……？真的么？我甚至不确定自己是不是喜欢她呢？</p>
+<p>不过之前被她拒绝邀约真的还是很伤心的，虽然确实有正当理由而且她也约了之后的时间，但是就是很伤心，因为：</p>
+<p>我的每次无端的主动都需要我极大的勇气，需要不止几十分钟，甚至更长时间的的勇气，至少在最近是这样的。</p>
+<p>所以被拒绝之后当然会很悲伤tomato。</p>
+<p>说起来，本来的计划是，结束后我送她到寝室楼下，结果，或许由于是她的主场，她主动提出送我到校门口。我当时怎么没有干脆提出让她送我到地铁检票口呢？感觉线下的自己真是沉默啊。不知道如果我当时真的这么说了会发生什么啊哈哈哈哈。</p>
+<p>在从寝室楼下走到校门口的路上，我发现自己不自觉的双手插在口袋里，由于口袋比较浅，似乎在我们之间隔开了一定的距离。虽然当时就注意到了这一点，但或许是由于外面实在是太冷了，或许是由于紧张，我一直也没有把手拿出来。下着小雨，她和以往一样很在意头发被淋湿，和之前一样说了一些关于洗过头发的话题，然后戴上了羽绒服的帽子，还注意到我的衣服并没有帽子。问我有没有带伞。</p>
+<p>为什么我当时没有直接把伞撑开呢？这种微弱的小雨已经不是第一次了，虽然我自己完全不在意，但是完全可以为了她把伞撑开。</p>
+<p>“如果回到过去那一个下雨天，我会为了你把伞撑开，我绝不再，转身离开。”</p>
+<p>只记得那段短短的路上我们依然聊着那些话题，极其稀疏的雨滴在我头上，微冷，我们没有触觉上的接触。我们走在路的右侧，我走在内侧，由于路肩有高度差，为了避免高度不同，我也走在了下面，主要是有高度差的情况下，我们之间的距离真的会过于远了吧。</p>
+<p>在学校北门的路口，她说：“那你是要走了吧”（不记得具体说的说是什么了，反正是她说的，然后我应答）。我们互相道了三次再见，每说一次就分开的更远一些，我向门外，她向门内走去，最后一次我主动向她挥挥手，她也向我挥挥手，此时我们之间大约间隔了一米多，然后我转身离开，走到她可能看见我的视线之外。</p>
+<p>为什么我当时不在她可能的视线范围内，再驻足一会呢？就那么沉默的注视着目送她远离也好：说不定可以看见她，可能的回头？</p>
+<p>线下的临场完全是身体的反应，这细微之处几乎无法诉诸言语。或许是我对她的情感还没有那么深，或许是在意往来的人们对我的眼神，或许是一整个白天为了这个夜晚我都实在是过于疲惫了吧，以至于刚分开时我反而有一种如释重负的感觉：终于把那份礼物送出去了啊。终于走入了这条，去年不曾涉足的道路。</p>
+<p>虽然我们在微信上最近都不怎么聊天，但是，似乎完全不影响我们线下啊，这或许是某种基于成本的理论，微信上的聊天是低成本的，线下的见面和我的礼物是高成本的，高成本的信号具有更高的可信度……？</p>
+<p>总之很开心，很开心我最终还是送给她了，我亲爱的HJJ。之后关于她的事情我或许可以写更多的，但是似乎还是时间上稍微短了一点。哎，相见时难别亦难，东风无力百花残，春蚕到死思方尽，蜡炬成灰泪始干。</p>
+<p><img src="https://r2-imgs.iliyian.com/img/loading-cat.gif" data-lazy-src="https://r2-imgs.iliyian.com/img/IMG_20261209_162810.jpg" alt="" title="小金豆"></p>
+<p>在厄尔尼诺现象带来的夏季高温在冬季肆虐了杭州和整个中国南部的几天后，断崖般寒冷的降临令我的身体舒服了不少，相比于炎热我更喜欢极寒，任冬风肆意吹透我的身体，我感到自己在冬夜独行的身体似乎透明了。</p>
+<p>天空中飘落着天气预报里没有的小雨，雨下世界的远处点着几盏小灯。</p>
+<p>我真的好希望我的未来能有她的参与，也希望她不要忘记我，希望我们的联系足够紧密。</p>
+<hr>
+<p>但是，这里有一些十分复杂的事情，涉及了一些我多年以来一直在探讨的课题，我很多文章的共同的某个主题，就使得：</p>
+<p>这不是我原先预期的结束，这甚至不是开始的结束，而是开始的开始。</p>
+<p>这开始甚至还没有真正开始。而现在的我已经心力交猝了。</p>
+<p>最健康的状态终究是完全忘记这件事情的存在么，那么和去年又有什么区别呢？历史似乎在不断重复，一次又一次，没有谁改变了自己。所想与所为与实际效果，果然是三件事情，这里已经是两次惊险的飞跃了。</p>
+<p>我似乎真的又要再一次目睹自己陷入过去的境地，而无法自己拯救自己了么，即使是在一次次看见那悲惨的结局之后。</p>
+<p>不知为何，我们似乎很久没有在微信上闲聊了：可能是我有阴影，可能是她不在意，可能是我太自卑或者自负，可能是她不在意。渴望而恐惧。</p>
+<p>我好冷，感觉全世界都向我压了过来。</p>
+<hr>
+<p>好吧纯粹是我又想多了，日常发散</p>
+</article><div class="tag_share"><div class="post-share"><div class="social-share" data-image="https://r2-imgs.iliyian.com/img/IMG_20261209_162810.jpg" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://r2-imgs.iliyian.com/js/butterfly-extsrc/1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://r2-imgs.iliyian.com/js/butterfly-extsrc/1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><hr class="custom-hr"/><div class="relatedPosts" data-embedding-recommend><div class="relatedPosts-list"><a class="pagination-related" href="/posts/98e522f4/" title="未送出的礼物"><img class="cover" src="https://r2-imgs.iliyian.com/img/loading-cat.gif" data-lazy-src="https://r2-imgs.iliyian.com/img/Clarity.png" onerror="onerror=null;src='https://r2-imgs.iliyian.com/img/vertin_sleeping.jpg'" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-03-03</div><div class="info-item-2">未送出的礼物</div></div><div class="info-2"><div class="info-item-1">永恒的都不是现世的，现世的都不是永恒的</div></div></div></a><a class="pagination-related" href="/posts/387b1cda/" title="她是很突然地来到我的身旁的"><img class="cover" src="https://r2-imgs.iliyian.com/img/loading-cat.gif" data-lazy-src="https://r2-imgs.iliyian.com/img/xiaoxi.png" onerror="onerror=null;src='https://r2-imgs.iliyian.com/img/vertin_sleeping.jpg'" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-07-20</div><div class="info-item-2">她是很突然地来到我的身旁的</div></div><div class="info-2"><div class="info-item-1">在秋分的前一天</div></div></div></a></div></div><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div><div class="comment-switch"><span class="first-comment">Waline</span><span id="switch-btn"></span><span class="second-comment">Gitalk</span></div></div><div class="comment-wrap"><div><div id="waline-wrap"></div></div><div><div id="gitalk-container"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="https://r2-imgs.iliyian.com/img/loading-cat.gif" data-lazy-src="https://r2-imgs.iliyian.com/img/37.jpg" onerror="this.onerror=null;this.src='https://http.cat/404'" alt="avatar"/></div><div class="author-info-name">iliyian</div><div class="author-info-description">是小可爱</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">58</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">39</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">22</div></a></div><a id="card-info-btn" target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/iliyian"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/iliyian" rel="external nofollow noreferrer" target="_blank" title="Github"><i class="fab fa-github"></i></a><a class="social-icon" href="https://t.me/iliyian" rel="external nofollow noreferrer" target="_blank" title="Telegram"><i class="fab fa-telegram"></i></a><a class="social-icon" href="https://steamcommunity.com/id/iliyian/" rel="external nofollow noreferrer" target="_blank" title="Steam"><i class="fab fa-steam"></i></a><a class="social-icon" href="https://space.bilibili.com/299627858" rel="external nofollow noreferrer" target="_blank" title="Bilibili"><i class="iconfont icon-bilibili2"></i></a><a class="social-icon" href="https://codeforces.com/profile/iliyian" rel="external nofollow noreferrer" target="_blank" title="Codeforces"><i class="iconfont icon-codeforces2"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">斜阳，负你残春泪几行。</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%80%81%E5%87%BA%E7%9A%84%E7%A4%BC%E7%89%A9"><span class="toc-number">1.</span> <span class="toc-text">送出的礼物</span></a></li></ol></div></div></div></div></main><footer id="footer" style="background-image: url(https://r2-imgs.iliyian.com/cdn-cgi/image/format=webp,quality=80/img/IMG_20261209_162810.jpg);" data-cover-src="https://r2-imgs.iliyian.com/img/IMG_20261209_162810.jpg"><div class="footer-other"><div class="yy-footer-lead"><div class="yy-footer-rule" aria-hidden="true"><span></span></div><p class="yy-footer-motto">To Be A Great Poet.</p><span class="yy-seal yy-seal--footer" aria-hidden="true"><span>易</span><span>安</span></span><nav class="yy-footer-links" aria-label="站点导航"><a class="yy-footer-link" href="/archives/">归档</a><span class="yy-footer-dot" aria-hidden="true">·</span><a class="yy-footer-link" href="/categories/">分类</a><span class="yy-footer-dot" aria-hidden="true">·</span><a class="yy-footer-link" href="/tags/">标签</a><span class="yy-footer-dot" aria-hidden="true">·</span><a class="yy-footer-link" href="/link/">任意门</a><span class="yy-footer-dot" aria-hidden="true">·</span><a class="yy-footer-link" href="/music/">音乐馆</a><span class="yy-footer-dot" aria-hidden="true">·</span><a class="yy-footer-link" href="/en/">English</a></nav></div><div class="yy-footer-social"><a class="yy-footer-social-link" href="https://github.com/iliyian" target="_blank" rel="noopener noreferrer" title="Github"><i class="fab fa-github" aria-hidden="true"></i><span>Github</span></a><a class="yy-footer-social-link" href="https://t.me/iliyian" target="_blank" rel="noopener noreferrer" title="Telegram"><i class="fab fa-telegram" aria-hidden="true"></i><span>Telegram</span></a><a class="yy-footer-social-link" href="https://steamcommunity.com/id/iliyian/" target="_blank" rel="noopener noreferrer" title="Steam"><i class="fab fa-steam" aria-hidden="true"></i><span>Steam</span></a><a class="yy-footer-social-link" href="https://space.bilibili.com/299627858" target="_blank" rel="noopener noreferrer" title="Bilibili"><i class="iconfont icon-bilibili2" aria-hidden="true"></i><span>Bilibili</span></a><a class="yy-footer-social-link" href="https://codeforces.com/profile/iliyian" target="_blank" rel="noopener noreferrer" title="Codeforces"><i class="iconfont icon-codeforces2" aria-hidden="true"></i><span>Codeforces</span></a></div><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2021 - 2026 By iliyian</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener external nofollow noreferrer" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.1.260810</a></span></div><div class="footer_custom_text"><a href="https://icp.gov.moe/?keyword=20232063" rel="external nofollow noreferrer" target="_blank">萌ICP备20232063号</a></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="translateLink" type="button" title="简繁转换">簡</button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><a id="to_comment" href="#post-comment" title="前往评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js" defer></script><script src="/js/main.js" defer></script><script>(function(){var src="/js/tw_cn-lazy.js";var loaded=!!window.translateFn,loading=false;window.translateFn=window.translateFn||{translateInitialization:function(){},translatePage:function(){},Traditionalized:function(s){return s},Simplized:function(s){return s}};function load(cb){if(loaded){cb&&cb();return}if(loading)return;loading=true;var s=document.createElement("script");s.src=src;s.onload=function(){loading=false;loaded=true;cb&&cb()};s.onerror=function(){loading=false};document.head.appendChild(s)}var saved=false;try{var v=JSON.parse(localStorage.getItem("translate-chn-cht"));saved=!!(v&&v.value)}catch(e){}if(saved)load();document.addEventListener("click",function(e){var el=e.target.closest&&e.target.closest("#translateLink");if(!el||loaded)return;e.preventDefault();e.stopImmediatePropagation();load(function(){window.translateFn.translatePage()})},true);})();</script><script src="https://r2-imgs.iliyian.com/js/@fancyapps/ui/6.1.14/dist/fancybox/fancybox.umd.js"></script><script src="https://r2-imgs.iliyian.com/js/vanilla-lazyload/19.1.3/dist/lazyload.iife.min.js" defer></script><div class="js-pjax"><script>(async () => {
+  const showKatex = () => {
+    document.querySelectorAll('#article-container .katex').forEach(el => el.classList.add('katex-show'))
+  }
+
+  if (!window.katex_js_css) {
+    window.katex_js_css = true
+    try {
+      await btf.getCSS('https://r2-imgs.iliyian.com/js/katex/0.18.1/dist/katex.min.css')
+      if (true) {
+        await btf.getScript('https://r2-imgs.iliyian.com/js/katex/0.18.1/dist/contrib/copy-tex.min.js')
+      }
+    } catch (e) {
+      console.error('[katex] failed to load assets, showing formulas anyway:', e)
+    }
+  }
+
+  showKatex()
+  btf.addGlobalFn('encrypt', showKatex, 'katex')
+})()</script><script>(() => {
+  const parseViewBox = viewBox => {
+    if (!viewBox) return null
+    const parts = viewBox.trim().split(/[\s,]+/).map(n => Number(n))
+    if (parts.length !== 4 || parts.some(n => Number.isNaN(n))) return null
+    return parts
+  }
+
+  const getSvgViewBox = svg => {
+    const attr = parseViewBox(svg.getAttribute('viewBox'))
+    if (attr) return attr
+
+    // Fallback: use bbox to build a viewBox
+    try {
+      const bbox = svg.getBBox()
+      if (bbox && bbox.width && bbox.height) return [bbox.x, bbox.y, bbox.width, bbox.height]
+    } catch (e) {
+      // getBBox may fail on some edge cases; ignore
+    }
+
+    const w = Number(svg.getAttribute('width')) || 0
+    const h = Number(svg.getAttribute('height')) || 0
+    if (w > 0 && h > 0) return [0, 0, w, h]
+    return [0, 0, 100, 100]
+  }
+
+  const setSvgViewBox = (svg, vb) => {
+    svg.setAttribute('viewBox', `${vb[0]} ${vb[1]} ${vb[2]} ${vb[3]}`)
+  }
+
+  const clamp = (v, min, max) => Math.max(min, Math.min(max, v))
+
+  const openSvgInNewTab = ({ source, initViewBox }) => {
+    const getClonedSvg = () => {
+      if (typeof source === 'string') {
+        const template = document.createElement('template')
+        template.innerHTML = source.trim()
+        const svg = template.content.querySelector('svg')
+        return svg ? svg.cloneNode(true) : null
+      }
+      if (source && typeof source.cloneNode === 'function') {
+        return source.cloneNode(true)
+      }
+      return null
+    }
+
+    const clone = getClonedSvg()
+    if (!clone) return
+    if (initViewBox && initViewBox.length === 4) {
+      clone.setAttribute('viewBox', initViewBox.join(' '))
+    }
+    if (!clone.getAttribute('xmlns')) clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg')
+    if (!clone.getAttribute('xmlns:xlink') && clone.innerHTML.includes('xlink:')) {
+      clone.setAttribute('xmlns:xlink', 'http://www.w3.org/1999/xlink')
+    }
+    // inject background to match current theme
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark'
+    const bg = getComputedStyle(document.body).backgroundColor || (isDark ? '#1e1e1e' : '#ffffff')
+    if (!clone.style.background) clone.style.background = bg
+
+    const serializer = new XMLSerializer()
+    const svgSource = serializer.serializeToString(clone)
+    const htmlSource = `<!doctype html><html><head><meta charset="utf-8" />
+      <style>
+        html, body { width: 100%; height: 100%; margin: 0; display: flex; align-items: center; justify-content: center; background: ${bg}; }
+        svg { max-width: 100%; max-height: 100%; height: auto; width: auto; }
+      </style>
+      </head><body>${svgSource}</body></html>`
+    const blob = new Blob([htmlSource], { type: 'text/html;charset=utf-8' })
+    const url = URL.createObjectURL(blob)
+    window.open(url, '_blank', 'noopener')
+
+    setTimeout(() => URL.revokeObjectURL(url), 5000)
+  }
+
+  const attachMermaidViewerButton = wrap => {
+    let btn = wrap.querySelector('.mermaid-open-btn')
+    if (!btn) {
+      btn = document.createElement('button')
+      btn.type = 'button'
+      btn.className = 'mermaid-open-btn'
+      wrap.appendChild(btn)
+    }
+
+    btn.innerHTML = '<i class="fa fa-search fa-fw" aria-hidden="true"></i>'
+
+    if (!btn.__mermaidViewerBound) {
+      btn.addEventListener('click', e => {
+        e.preventDefault()
+        e.stopPropagation()
+        const svg = wrap.__mermaidOriginalSvg || wrap.querySelector('svg')
+        if (!svg) return
+        const initViewBox = wrap.__mermaidInitViewBox
+        openSvgInNewTab({ source: svg, initViewBox })
+      })
+      btn.__mermaidViewerBound = true
+    }
+  }
+
+  // Zoom around a point (px, py) in the SVG viewport (in viewBox coordinates)
+  const zoomAtPoint = (vb, factor, px, py) => {
+    const w = vb[2] * factor
+    const h = vb[3] * factor
+    const nx = px - (px - vb[0]) * factor
+    const ny = py - (py - vb[1]) * factor
+    return [nx, ny, w, h]
+  }
+
+  const initMermaidGestures = wrap => {
+    // Clean up previous event listeners and pending frames
+    if (wrap.__mermaidAbortController) {
+      wrap.__mermaidAbortController.abort()
+      if (wrap.__mermaidRafId) cancelAnimationFrame(wrap.__mermaidRafId)
+    }
+    const ac = new AbortController()
+    wrap.__mermaidAbortController = ac
+    const svg = wrap.querySelector('svg')
+    if (!svg) return
+
+    // Ensure viewBox exists so gestures always work
+    const initVb = getSvgViewBox(svg)
+    wrap.__mermaidInitViewBox = initVb
+    wrap.__mermaidCurViewBox = initVb.slice()
+    setSvgViewBox(svg, initVb)
+    // Disable default gestures to prevent scroll chaining and pinch-zoom penetration in Chrome
+    svg.style.touchAction = 'none'
+
+    // Cache BoundingClientRect, throttled on scroll to reduce reflow
+    let cachedRect = svg.getBoundingClientRect()
+    let rectDirty = false
+    const markRectDirty = () => { rectDirty = true }
+    window.addEventListener('resize', markRectDirty, { signal: ac.signal })
+    window.addEventListener('scroll', markRectDirty, { signal: ac.signal, capture: true })
+    const getRect = () => {
+      if (rectDirty) {
+        cachedRect = svg.getBoundingClientRect()
+        rectDirty = false
+      }
+      return cachedRect
+    }
+
+    // Precompute clamp bounds from initial viewBox
+    const minW = initVb[2] * 0.1
+    const maxW = initVb[2] * 10
+    const minH = initVb[3] * 0.1
+    const maxH = initVb[3] * 10
+    const clampVb = vb => {
+      const out = vb.slice()
+      out[2] = clamp(out[2], minW, maxW)
+      out[3] = clamp(out[3], minH, maxH)
+      return out
+    }
+
+    // Throttle DOM updates using requestAnimationFrame
+    let pendingVb = null
+    let rafId = null
+    const applyVb = () => {
+      if (pendingVb) {
+        wrap.__mermaidCurViewBox = pendingVb
+        setSvgViewBox(svg, pendingVb)
+        pendingVb = null
+      }
+      rafId = null
+      wrap.__mermaidRafId = null
+    }
+    const setCurVb = vb => {
+      pendingVb = clampVb(vb)
+      if (!rafId) {
+        rafId = requestAnimationFrame(applyVb)
+        wrap.__mermaidRafId = rafId
+      }
+    }
+
+    const state = {
+      pointers: new Map(),
+      startVb: null,
+      startDist: 0,
+      lastPointerX: 0,
+      lastPointerY: 0
+    }
+
+    const onPointerDown = e => {
+      if (e.pointerType === 'mouse' && e.button !== 0) return
+      svg.setPointerCapture(e.pointerId)
+      const curVb = wrap.__mermaidCurViewBox
+      state.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+      if (state.pointers.size === 1) {
+        state.startVb = curVb.slice()
+        state.lastPointerX = e.clientX
+        state.lastPointerY = e.clientY
+      } else if (state.pointers.size === 2) {
+        const pts = [...state.pointers.values()]
+        const dx = pts[0].x - pts[1].x
+        const dy = pts[0].y - pts[1].y
+        state.startDist = Math.hypot(dx, dy)
+        state.startVb = curVb.slice()
+      }
+    }
+
+    const onPointerMove = e => {
+      if (!state.pointers.has(e.pointerId)) return
+      state.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+      const curVb = wrap.__mermaidCurViewBox
+      const rect = getRect()
+      if (state.pointers.size === 1 && state.startVb) {
+        const p = state.pointers.values().next().value
+        const dxClient = p.x - state.lastPointerX
+        const dyClient = p.y - state.lastPointerY
+        state.lastPointerX = p.x
+        state.lastPointerY = p.y
+        const dx = dxClient * (curVb[2] / rect.width)
+        const dy = dyClient * (curVb[3] / rect.height)
+        setCurVb([curVb[0] - dx, curVb[1] - dy, curVb[2], curVb[3]])
+        return
+      }
+      if (state.pointers.size === 2 && state.startVb && state.startDist > 0) {
+        const pts = [...state.pointers.values()]
+        const dx = pts[0].x - pts[1].x
+        const dy = pts[0].y - pts[1].y
+        const dist = Math.hypot(dx, dy)
+        if (!dist) return
+        const factor = state.startDist / dist
+        const cx = (pts[0].x + pts[1].x) / 2
+        const cy = (pts[0].y + pts[1].y) / 2
+        const px = curVb[0] + (cx - rect.left) * (curVb[2] / rect.width)
+        const py = curVb[1] + (cy - rect.top) * (curVb[3] / rect.height)
+        setCurVb(zoomAtPoint(state.startVb, factor, px, py))
+      }
+    }
+
+    const onPointerUpOrCancel = e => {
+      // Release PointerCapture to avoid event capture anomalies
+      if (svg.hasPointerCapture && svg.hasPointerCapture(e.pointerId)) {
+        svg.releasePointerCapture(e.pointerId)
+      }
+      state.pointers.delete(e.pointerId)
+      if (state.pointers.size === 0) {
+        state.startVb = null
+        state.startDist = 0
+      } else if (state.pointers.size === 1) {
+        const p = state.pointers.values().next().value
+        state.lastPointerX = p.x
+        state.lastPointerY = p.y
+      }
+    }
+
+    const onWheel = e => {
+      // Prevent event bubbling from triggering external scroll
+      e.preventDefault()
+      e.stopPropagation()
+      // Normalize deltaY across deltaMode (Chrome uses pixels, Safari uses lines)
+      let delta = e.deltaY
+      if (e.deltaMode === 1) delta *= 16
+      else if (e.deltaMode === 2) delta *= 400
+
+      // Continuous zoom factor: smoother than fixed 1.1/0.9 steps
+      const zoomFactor = Math.pow(1.001, delta)
+
+      const curVb = wrap.__mermaidCurViewBox
+      const rect = getRect()
+      const px = curVb[0] + (e.clientX - rect.left) * (curVb[2] / rect.width)
+      const py = curVb[1] + (e.clientY - rect.top) * (curVb[3] / rect.height)
+      setCurVb(zoomAtPoint(curVb, zoomFactor, px, py))
+    }
+
+    const onDblClick = () => {
+      const init = wrap.__mermaidInitViewBox
+      if (init) setCurVb(init)
+    }
+
+    svg.addEventListener('pointerdown', onPointerDown, { signal: ac.signal })
+    svg.addEventListener('pointermove', onPointerMove, { signal: ac.signal })
+    svg.addEventListener('pointerup', onPointerUpOrCancel, { signal: ac.signal })
+    svg.addEventListener('pointercancel', onPointerUpOrCancel, { signal: ac.signal })
+    svg.addEventListener('wheel', onWheel, { passive: false, signal: ac.signal })
+    svg.addEventListener('dblclick', onDblClick, { signal: ac.signal })
+  }
+
+  const runMermaid = ele => {
+    window.loadMermaid = true
+    const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'default'
+    ele.forEach((item, index) => {
+      const mermaidSrc = item.firstElementChild
+      // Clean up event listeners and stale content before re-rendering
+      if (item.__mermaidAbortController) {
+        item.__mermaidAbortController.abort()
+      }
+      const oldSvg = item.querySelector('svg')
+      if (oldSvg) oldSvg.remove()
+      const oldError = item.querySelector('.mermaid-error')
+      if (oldError) oldError.remove()
+      let config = {}
+      try {
+        config = mermaidSrc.dataset.config ? JSON.parse(mermaidSrc.dataset.config) : {}
+      } catch (e) {
+        console.warn('[mermaid] failed to parse dataset.config:', e)
+      }
+      if (!config.theme) {
+        config.theme = theme
+      }
+      const mermaidThemeConfig = `%%{init: ${JSON.stringify(config)}}%%\n`
+      const mermaidID = `mermaid-${index}`
+      const mermaidDefinition = mermaidThemeConfig + mermaidSrc.textContent
+
+      const renderMermaid = svg => {
+        mermaidSrc.insertAdjacentHTML('afterend', svg)
+        if (true) initMermaidGestures(item)
+        item.__mermaidOriginalSvg = svg
+        if (true) attachMermaidViewerButton(item)
+      }
+
+      const handleError = err => {
+        console.error(`[mermaid] render failed for block #${index}:`, err)
+        const errorEl = document.createElement('div')
+        errorEl.className = 'mermaid-error'
+        errorEl.textContent = `Mermaid render error: ${err.message || err}`
+        mermaidSrc.insertAdjacentElement('afterend', errorEl)
+      }
+
+      try {
+        const renderFn = mermaid.render(mermaidID, mermaidDefinition)
+        // mermaid v9 and v10 compatibility
+        if (typeof renderFn === 'string') {
+          renderMermaid(renderFn)
+        } else {
+          renderFn.then(({ svg }) => renderMermaid(svg)).catch(handleError)
+        }
+      } catch (err) {
+        handleError(err)
+      }
+    })
+  }
+
+  const codeToMermaid = $article => {
+    const codeMermaidEle = $article.querySelectorAll('pre > code.mermaid')
+    if (codeMermaidEle.length === 0) return
+
+    codeMermaidEle.forEach(ele => {
+      const preEle = document.createElement('pre')
+      preEle.className = 'mermaid-src'
+      preEle.hidden = true
+      preEle.textContent = ele.textContent
+      const newEle = document.createElement('div')
+      newEle.className = 'mermaid-wrap'
+      newEle.appendChild(preEle)
+      ele.parentNode.replaceWith(newEle)
+    })
+  }
+
+  const loadMermaid = () => {
+    const $article = document.getElementById('article-container')
+    if (!$article) return
+
+    if (true) codeToMermaid($article)
+    const $mermaid = $article.querySelectorAll('.mermaid-wrap')
+    if ($mermaid.length === 0) return
+
+    const runMermaidFn = () => runMermaid($mermaid)
+    btf.addGlobalFn('themeChange', runMermaidFn, 'mermaid')
+    window.loadMermaid ? runMermaidFn() : btf.getScript('https://r2-imgs.iliyian.com/js/mermaid/11.16.0/dist/mermaid.min.js').then(runMermaidFn)
+  }
+
+  btf.addGlobalFn('encrypt', loadMermaid, 'mermaid')
+  window.pjax ? loadMermaid() : document.addEventListener('DOMContentLoaded', loadMermaid)
+})()</script><script>(() => {
+  let initFn = window.walineFn || null
+  const isShuoshuo = GLOBAL_CONFIG_SITE.pageType === 'shuoshuo'
+  const option = {"locale":{"placeholder":"世界上的一队小小的漂泊者呀，请留下你们的足印在我的文字里","sofa":"她的热切的脸，如夜雨似的，搅扰着我的梦魂。","reactionTitle":"留下批语","reaction0":"好","reaction1":"妙","reaction2":"叹","reaction3":"思","reaction4":"笑"},"reaction":["data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7","data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7","data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7","data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7","data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"]}
+
+  const destroyWaline = ele => ele.destroy()
+
+  const initWaline = (Fn, el = document, path = window.location.pathname) => {
+    const waline = Fn({
+      el: el.querySelector('#waline-wrap'),
+      serverURL: 'https://waline.iliyian.com/',
+      pageview: false,
+      dark: 'html[data-theme="dark"]',
+      comment: false,
+      ...option,
+      path: isShuoshuo ? path : (option && option.path) || path
+    })
+
+    let lightboxObserver = null
+    if (GLOBAL_CONFIG.lightbox !== 'null') {
+      const wrap = el.querySelector('#waline-wrap')
+      if (wrap) {
+        lightboxObserver = new MutationObserver(mutations => {
+          const imgs = []
+          mutations.forEach(mutation => {
+            mutation.addedNodes.forEach(node => {
+              if (node.nodeType !== 1) return
+              const nodeImgs = node.matches && node.matches('img') ? [node] : node.querySelectorAll('img')
+              nodeImgs.forEach(img => imgs.push(img))
+            })
+          })
+          const lightboxImgs = imgs.filter(img => img.closest('.wl-content') && !img.classList.contains('wl-emoji'))
+          if (lightboxImgs.length) btf.loadLightbox(lightboxImgs)
+        })
+        lightboxObserver.observe(wrap, { childList: true, subtree: true })
+      }
+    }
+
+    if (isShuoshuo) {
+      window.shuoshuoComment.destroyWaline = () => {
+        lightboxObserver && lightboxObserver.disconnect()
+        destroyWaline(waline)
+        if (el.children.length) {
+          el.innerHTML = ''
+          el.classList.add('no-comment')
+        }
+      }
+    }
+  }
+
+  const loadWaline = (el, path) => {
+    if (initFn) initWaline(initFn, el, path)
+    else {
+      btf.getCSS('https://r2-imgs.iliyian.com/js/@waline/client/3.15.2/dist/waline.css')
+        .then(() => import('https://r2-imgs.iliyian.com/js/@waline/client/3.15.2/dist/waline.js'))
+        .then(({ init }) => {
+          initFn = init || Waline.init
+          initWaline(initFn, el, path)
+          window.walineFn = initFn
+        })
+    }
+  }
+
+  if (isShuoshuo) {
+    'Waline' === 'Waline'
+      ? window.shuoshuoComment = { loadComment: loadWaline }
+      : window.loadOtherComment = loadWaline
+    return
+  }
+
+  if ('Waline' === 'Waline' || !false) {
+    if (false) btf.loadComment(document.getElementById('waline-wrap'),loadWaline)
+    else setTimeout(loadWaline, 0)
+  } else {
+    window.loadOtherComment = loadWaline
+  }
+})()</script><script>(() => {
+  const isShuoshuo = GLOBAL_CONFIG_SITE.pageType === 'shuoshuo'
+  const option = null
+
+  const commentCount = n => {
+    const isCommentCount = document.querySelector('#post-meta .gitalk-comment-count')
+    if (isCommentCount) {
+      isCommentCount.textContent= n
+    }
+  }
+
+  const initGitalk = (el, path) => {
+    if (isShuoshuo) {
+      window.shuoshuoComment.destroyGitalk = () => {
+        if (el.children.length) {
+          el.innerHTML = ''
+          el.classList.add('no-comment')
+        }
+      }
+    }
+
+    const gitalk = new Gitalk({
+      clientID: '82d3ae30fb1309b8aef2',
+      clientSecret: '9a7da5f699aaa02763e4ad89e662fff858e00511',
+      repo: 'blog_comments',
+      owner: 'iliyian',
+      admin: ['iliyian'],
+      updateCountCallback: commentCount,
+      ...option,
+      id: isShuoshuo ? path : (option && option.id) || 'c4d6438095a3db859eb82198d1e87d2e'
+    })
+
+    gitalk.render('gitalk-container')
+  }
+
+  const loadGitalk = async(el, path) => {
+    if (typeof Gitalk === 'function') initGitalk(el, path)
+    else {
+      await btf.getCSS('https://r2-imgs.iliyian.com/js/gitalk/1.8.0/dist/gitalk.css')
+      await btf.getScript('https://r2-imgs.iliyian.com/js/gitalk/1.8.0/dist/gitalk.min.js')
+      initGitalk(el, path)
+    }
+  }
+
+  if (isShuoshuo) {
+    'Waline' === 'Gitalk'
+      ? window.shuoshuoComment = { loadComment: loadGitalk }
+      : window.loadOtherComment = loadGitalk
+    return
+  }
+
+  if ('Waline' === 'Gitalk' || !false) {
+    if (false) btf.loadComment(document.getElementById('gitalk-container'), loadGitalk)
+    else loadGitalk()
+  } else {
+    window.loadOtherComment = loadGitalk
+  }
+})()</script></div><script defer src="/js/cover-colors.js?v=5fc15216"></script><script defer src="/js/cover-accent.js"></script><script defer src="/js/seal.js"></script><script defer src="/js/a11y.js"></script><script defer src="/js/sidebar-nav.js"></script><script defer src="/js/hbe-enhance.js"></script><script defer src="/js/pjax-transition.js"></script><link rel="stylesheet" href="https://r2-imgs.iliyian.com/js/aplayer/1.10.1/dist/APlayer.min.css" media="print" onload="this.media='all'"><script defer src="https://r2-imgs.iliyian.com/js/aplayer/1.10.1/dist/APlayer.min.js"></script><script defer src="/js/Meting.min.js"></script><script>var meting_api='https://meting-api.iliyian.com/api?server=:server&type=:type&id=:id&auth=:auth&r=:r';</script><meting-js server="tencent" type="playlist" id="2374187585" fixed="true" autoplay="false" list-folded="true" order="random" preload="none"></meting-js><script> (function() { var meting = document.querySelector('meting-js[fixed="true"]'); if (meting) { meting.addEventListener('load', function(e) { var ap = e.detail.aplayer; if (ap) { setTimeout(function() { var btn = ap.template.lrcButton; if (btn && !btn.classList.contains('aplayer-icon-lrc-inactivity')) { btn.click(); } }, 300); } }); } })(); </script><script defer pjax data-api="https://busuanzi.iliyian.com/api" data-prefix="busuanzi_value" src="https://busuanzi.iliyian.com/js"></script><script>
+document.addEventListener('pjax:complete', function () {
+  if (window._paq) {
+    _paq.push(['setCustomUrl', location.href]);
+    _paq.push(['setDocumentTitle', document.title]);
+    _paq.push(['trackPageView']);
+  }
+});
+</script>
+<script src="/js/music.js" defer></script><script defer src="/js/live2d/core.js"></script><script defer src="/js/live2d/motion.js"></script><script defer src="/js/live2d/audio.js"></script><script defer src="/js/live2d/ui.js"></script><script defer src="/js/live2d/intimacy.js"></script><script defer src="/js/live2d/patches.js"></script><script defer src="/js/live2d/main.js"></script><script>
+function initTranslateBtn(){
+  if(document.querySelector('.post-meta-translate')) return;
+  if(document.querySelector('#post-meta')){
+    const path = location.pathname;
+
+    const separator = document.createElement('span');
+    separator.className = 'post-meta-separator';
+    separator.innerHTML = ' | ';
+
+    const wrapper = document.createElement('span');
+    wrapper.className = 'post-meta-translate';
+
+    const icon = document.createElement('i');
+    icon.className = 'fas fa-language fa-fw post-meta-icon';
+
+    const btn = document.createElement('a');
+    if(path.startsWith('/en/')){
+      btn.href = path.replace('/en/', '/');
+      btn.innerHTML = '中文';
+    } else {
+      btn.href = '/en' + path;
+      btn.innerHTML = 'English';
+    }
+    btn.style.cssText = 'color: #ffffff; text-decoration: none; transition: all .2s; border-bottom: 1px solid var(--light-grey);';
+    btn.onmouseover = function(){ this.style.color = '#4a7a94'; this.style.borderBottomColor = '#4a7a94'; };
+    btn.onmouseout = function(){ this.style.color = '#ffffff'; this.style.borderBottomColor = 'var(--light-grey)'; };
+    // 中英两站是独立构建，样式与 GLOBAL_CONFIG 不同，必须整页跳转
+    btn.addEventListener('click', function(e){
+      e.preventDefault();
+      window.location.href = btn.href;
+    });
+
+    wrapper.appendChild(icon);
+    wrapper.appendChild(btn);
+
+    const meta = document.querySelector('#post-meta .meta-firstline');
+    if(meta) {
+      meta.appendChild(separator);
+      meta.appendChild(wrapper);
+    }
+  }
+}
+document.addEventListener('DOMContentLoaded', initTranslateBtn);
+document.addEventListener('pjax:complete', initTranslateBtn);
+</script>
+<script id="click-show-text" src="https://r2-imgs.iliyian.com/js/butterfly-extsrc/1.1.6/dist/click-show-text.min.js" data-mobile="true" data-text="I,LOVE,YOU" data-fontsize="15px" data-random="false" async="async"></script><script src="https://r2-imgs.iliyian.com/js/pjax/0.2.8/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"]):not([data-fancybox]):not([href="/music/"]):not([href="/diary/"]):not([href="/en/"])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      if (!item.parentNode) return
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || ''
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    const responseURL = e.request && e.request.responseURL
+    if (e.request && e.request.status === 404) {
+      true
+        ? pjax.loadUrl('/404')
+        : responseURL && (window.location.href = responseURL)
+    } else if (responseURL) {
+      window.location.href = responseURL
+    }
+  })
+})</script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="搜索文章" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script>(function(){var src="/js/search/local-search-lazy.js";var loaded=false,loading=false;function load(cb){if(loaded){cb&&cb();return}if(loading)return;loading=true;var s=document.createElement("script");s.src=src;s.onload=function(){loading=false;loaded=true;cb&&cb()};s.onerror=function(){loading=false};document.head.appendChild(s)}document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("#search-button");if(!b||loaded)return;e.preventDefault();e.stopImmediatePropagation();load(function(){var t=document.querySelector("#search-button > .search");t&&t.click()})},true);})();</script></div></div></body></html>
